@@ -29,6 +29,11 @@ export default function Profile() {
     setForm(active ?? {});
   }, [active]);
 
+  useEffect(() => {
+    console.log("[Profile] mounted", { active });
+    return () => console.log("[Profile] unmounted");
+  }, []);
+
   // autosave when user types (debounced)
   useEffect(() => {
     // only autosave when email present (use as id)

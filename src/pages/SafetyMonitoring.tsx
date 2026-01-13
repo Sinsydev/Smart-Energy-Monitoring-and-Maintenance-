@@ -233,10 +233,6 @@ export default function SafetyMonitoring() {
 
 
   // handlers for sensor popup
-  const handleSensorSelect = (s: Sensor) => {
-    setSelectedSensor(s);
-    setRenameValue(s.label);
-  };
 
   const handleRename = () => {
     if (!selectedSensor) return;

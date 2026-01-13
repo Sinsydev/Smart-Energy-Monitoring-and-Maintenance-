@@ -41,7 +41,8 @@ export default function Hero() {
           Smart Homes Energy Power
         </h1>
         <p className="mt-4 max-w-2xl text-sm md:text-lg">
-          Protecting communities through intelligent incident reporting and response.
+          Control your home energy with intelligence and ease.
+          Monitor usage, reduce waste, and stay powered—anytime, anywhere.
         </p>
         <div className="mt-6 flex gap-3">
           <a

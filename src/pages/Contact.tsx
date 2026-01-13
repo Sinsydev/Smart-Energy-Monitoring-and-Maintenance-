@@ -1,9 +1,14 @@
-import { useState, ChangeEvent, FormEvent } from "react";
+import { useState, ChangeEvent, FormEvent, useEffect } from "react";
 import { motion } from "framer-motion";
 
 export default function Contact() {
   const [message, setMessage] = useState("");
   const [sent, setSent] = useState(false);
+
+  useEffect(() => {
+    console.log("[Contact] mounted");
+    return () => console.log("[Contact] unmounted");
+  }, []);
 
   const onSubmit = (e: FormEvent) => {
     e.preventDefault();
